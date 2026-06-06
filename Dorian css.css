@@ -1,0 +1,473 @@
+/*
+  Free to use CSS template by Katie (#106445).
+  This code may be altered, edited, or re-uploaded. 
+  Please do NOT remove this credit!
+*/
+
+
+/* FONT (From Google Fonts) */
+
+@import url('FONT LINK HERE');
+
+/* BACKGROUND */
+
+body {
+	background: url('https://i.imgur.com/8Hc6t5v.jpg') center center fixed;
+	background-size: 100%;
+	font-family: https://fonts.googleapis.com/css2?family=Varela+Round&display=swap;
+	color: #992008;
+}
+
+
+/* FEED ALL, PLAY ALL */
+
+.feature {
+	background: rgba(22, 105, 153, 0.6) !important;
+	color: #b9240f !important;
+	border: none !important;
+	border-radius: 5px !important;
+}
+
+
+/* TOPBAR ("Welcome back, ___"), NAVBAR (Den/Crossroads/Etc.) */
+
+.topbar {
+	background: rgba(5, 51, 64, 0.6);
+	border: none;
+	border-top: none;
+	color: #C5928B;
+	border-radius: 5px;
+	font-family: https://fonts.googleapis.com/css2?family=Varela+Round&display=swap;
+}
+
+.navbar {
+	background: rgba(30, 118, 143, 0.6);
+	border-bottom: none;
+	font-family: https://fonts.googleapis.com/css2?family=Varela+Round&display=swap;
+	color: #C5928B;
+	border-radius: 5px;
+}
+
+.navbar li a {
+	color: #C5928B !important;
+}
+
+/* NAVBAR HOVER COLOR */
+
+.navbar li a:hover {
+	background: rgba(29, 171, 173, 0.6) !important;
+}
+
+
+/* MAIN PANEL */
+
+/* RIGHT SIDE */
+.container.main {
+	background: rgba(5, 51, 64, 0.6);
+	border: none;
+	box-shadow: none;
+	border-radius: 5px;
+}
+
+/* LEFT SIDE */
+.col-md-9 {
+	background: none;
+}
+
+
+/* BREADCRUMB (Home / Den) */
+
+.breadcrumb {
+	background: rgba(121, 175, 176, 0.6);
+}
+
+.breadcrumb .active {
+	color: #C5928B;
+}
+
+
+/* ALERTS (ie. "Your lionesses have returned from hunting!") */
+
+.alert {
+	background: rgba(23, 29, 130, 0.6);
+	border: none;
+	color: #C5928B;
+}
+
+.alert-warning,
+.alert-danger {
+	background: rgba(110, 8, 38, 0.6);
+	color: #C5928B;
+}
+
+
+/* "King Dynasty, Pride Dynasty, Achievements, Showcase" Panels */
+
+.feature,
+div.left {
+	background: rgba(12, 89, 130, 0.6);
+	border: none;
+}
+
+
+/* ENERGY BARS, ACHIEVEMENTS, & BOOKMARKS */
+
+.panel {
+	background: rgba(8, 50, 102, 0.6) !important;
+	box-shadow: none !important;
+	border: none !important;
+	color: #b9240f !important;
+}
+
+/* ENERGY BAR BACKGROUND */
+.progress {
+	background: rgba(7, 26, 48, 0.6);
+	color: #C5928B !important;
+}
+
+/* ENERGY BAR TEXT */
+.progress div {
+	color: #C5928B !important;
+}
+
+/* ENERGY BAR COLOR */
+.progress-bar {
+	background: rgba(5, 64, 135, 0.6);
+	color: #C5928B !important;
+}
+
+
+/* CHAT */
+
+.s-chat-message:nth-child(even) {
+	background: #072852 !important;
+	border: none !important;
+}
+
+.s-chat-message:nth-child(odd) {
+	background: #08356e !important;
+	border: none !important;
+}
+
+/* PINNED MESSAGE */
+.s-chat-message__pinned {
+	background: #041933 !important;
+	color: #b9240f !important;
+	border: none !important;
+}
+
+.s-chat-message_timestamp {
+	color: #ab3a24 !important;
+}
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+/* CURRENT CHANNEL TAB (MAIN, SALES, ETC.) */
+button#label_currentChannel {
+	border: none !important;
+	background: #083266 !important;
+}
+
+
+/* BIGGEST HEADER ("___"'s DEN) */
+
+h1 {
+	color: #C5928B;
+	font-size: 72px;
+	text-align: center;
+}
+
+
+/* MEDIUM HEADER */
+
+h2 {
+	color: #102A34;
+	font-size: 24px;
+	text-align: center;
+}
+
+
+/* SMALL HEADER */
+
+h3 {
+	color: #102A34 !important;
+	font-size: 14px !important
+}
+
+
+/* LION INFO TABLE (Level, Stats, Branch, Territory Count, Etc.) */
+
+
+/* PANEL BACKGROUND COLOR */
+.table {
+	background: rgba(20, 32, 74, 0.6);
+	border: none !important;
+	border-collapse: separate;
+	border-radius: 5px;
+}
+
+
+/* HEADERS COLOR (King Name + Title, "There are _ lions with mutations in _'s pride.") */
+.top,
+.bottom,
+th {
+	background: rgba(3, 13, 48, 0.6) !important;
+	color: #082ea1 !important;
+	border-radius: 5px;
+}
+
+
+/* Block of color where "Territory Description, Player Name, Avatar URL" etc. are */
+
+.table .left {
+	background: rgba(20, 32, 74, 0.6)
+}
+
+/* Affects the color behind your territory description, player name, etc. */
+
+input,
+select,
+textarea {
+	background: rgba(23, 42, 110, 0.6) !important;
+	border: none !important;
+	border-color: black;
+	border-radius: 5px;
+	box-shadow: none !important;
+	color: black !important;
+	text-shadow: none !important;
+}
+
+
+/* Color behind "Level, Stats, Branch, Territory" etc. */
+
+.inner-table .left {
+	background: rgba(9, 31, 110, 0.6) !important;
+}
+
+
+/* Color behind the number of all of the things above */
+
+.inner-table .right {
+	background: rgba(32, 53, 128, 0.6)
+}
+
+/* IGNORE */
+.right_odd {
+	background: none !important;
+}
+
+
+/* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
+
+.item-header {
+	background: rgba(16, 42, 52, 0.6) !important;
+	color: #C5928B  !important;
+}
+
+.item {
+	background: rgba(18, 82, 107, 0.6) !important;
+	border: none !important;
+}
+
+
+/* BEETLE MOUND TOPBAR (Where it says Beetle Training Grounds, Beetle Battling, etc.) */
+
+.sub_menu {
+	background: rgba(16, 42, 52, 0.6) !important;
+}
+
+.sub_menu_item_selected {
+	background: rgba(27, 87, 110, 0.6) !important;
+}
+
+
+/* Affects the color behind "_ Unsorted", "_ Pregnant Lionesses", etc. and cave/mound names */
+
+.cave-grid,
+.mound-grid {
+	background: rgba(6, 77, 105, 0.6);
+	border: none !important;
+}
+
+
+/* LINKS & LINK HOVER COLOR */
+
+a:link,
+a:visited {
+	color: #b9240f !important;
+}
+
+a:hover {
+	color: #ff4930 !important;
+}
+
+
+/* BOXES (Copy paste to add more or less) */
+
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	display: flex;
+	justify-content: center
+}
+
+.Box1 {
+	float: left;
+	background: rgba(22, 105, 153, 0.6);
+	color: #C5928B ;
+	padding: 15px;
+	border: none;
+	border-radius: 5px;
+	margin: 5px;
+	height: 300px;
+	width: 350px;
+	overflow: auto;
+	margin-bottom: 25px;
+	transition: 1s /* HOW FAST HOVER BOX EXPANDS TO FULL SIZE */7
+}
+
+/* HOVER BOX (SIZE WHEN HOVERING OVER) */
+.Box1:hover {
+	overflow-y: auto;
+}
+
+.Box2 {
+	float: left;
+	background: rgba(22, 105, 153, 0.6);
+	color: #C5928B ;
+	padding: 15px;
+	border: none;
+	border-radius: 5px;
+	margin: 5px;
+	height: 300px;
+	width: 350px;
+	overflow: hidden;
+	margin-bottom: 25px;
+	transition: 1s /* HOW FAST HOVER BOX EXPANDS TO FULL SIZE */
+}
+
+/* HOVER BOX (SIZE WHEN HOVERING OVER) */
+.Box2:hover {
+	overflow-y: auto;
+}
+
+
+/* SCROLL BAR */
+
+::-webkit-scrollbar {
+	width: 7px;
+	height: 7px;
+}
+
+
+/* SCROLL BAR BACKGROUND */
+
+::-webkit-scrollbar-track {
+	background: #C5928B;
+}
+
+
+/* SCROLL BAR "THUMB" */
+
+::-webkit-scrollbar-thumb {
+	background: #102A34;
+	border-radius: 4px;
+}
+
+
+/* LION AND USER AVATAR OPACITY */
+
+div#lion_image {
+	opacity: 0.6;
+}
+
+table#player img {
+	opacity: 0.6;
+}
+
+
+/* CIRCULAR LION AND USER AVATAR */
+
+div#lion_image {
+	border-radius: 50% !important;
+	overflow: hidden;
+	margin-top: 19px;
+	margin-left: 6px;
+}
+
+table#player img {
+	border-radius: 50% !important;
+	overflow: hidden;
+}
+
+
+/* LIODEN LOGO REPLACER */
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://i.imgur.com/byosGML.png');
+}
+
+
+/* PREGNANT LIONESSES */
+
+div.cave-grid>img {
+	content: url('https://i.imgur.com/xSmY61z.jpg')!important;
+}
+
+
+/* CAVES (Copy paste to add more) */
+
+a[href$="236766"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/9HMuOsq.png')!important;
+}
+
+a[href$="254881"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/awL9HVh.png')!important;
+}
+
+a[href$="186331"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/RdT492O.png')!important;
+}
+
+a[href$="350663"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/Jb41ogV.jpg')!important;
+}
+
+a[href$="519437"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/7gsQ9gP.jpeg')!important;
+}
+
+a[href$="519438"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/2jVtlPN.jpeg')!important;
+}
+
+a[href$="519439"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/CTrPHyz.jpeg')!important;
+}
+
+/* UNSORTED */
+
+a[href$="unsorted.php?id=298328"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/2Cw89OK.jpg')!important;
+}
+
+
+/* PRIDE OVERVIEW */
+
+a[href$="lionoverview.php?id=298328"]>div.cave-grid>img {
+	content: url('https://i.imgur.com/re8LIcM.jpg')!important;
+}
+
+
+/* MOUNDS */
+
+.mound-grid img {
+	background: url('https://i.imgur.com/AVORHvM.jpg');
+	width: 0;
+	height: 0;
+	padding-top: 80px;
+	padding-right: 130px;
+}
